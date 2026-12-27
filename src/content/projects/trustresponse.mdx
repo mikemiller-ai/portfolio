@@ -20,10 +20,11 @@ technologies:
   - AWS CDK
 liveUrl: "https://trustresponse.mikemiller.ai"
 githubUrl: "https://github.com/mikemiller-ai"
-coverImage: "/images/projects/trustresponse.png"
-video: "/media/trustresponse-film.mp4"
-videoPoster: "/media/trustresponse-film-poster.jpg"
-videoCaptions: "/media/trustresponse-film.vtt"
+coverImage: "/images/projects/trustresponse-cover.jpg"
+video: "/media/trustresponse-product-film.mp4"
+videoPoster: "/media/trustresponse-product-film-poster.jpg"
+detailPoster: "/media/trustresponse-product-film-poster.jpg"
+videoCaptions: "/media/trustresponse-product-film.vtt"
 ---
 
 ## Overview
@@ -37,8 +38,9 @@ It is a live demo running on AWS. The most interesting thing to watch is the age
 a retrieval agent, a compliance critic, and a gap agent reasoning out loud, then routing a
 risky question to a human instead of guessing.
 
-> The results below come from a synthetic golden set of 150 questions, not a customer
-> deployment. I frame them as demonstrated behavior.
+> The results below come from the app's own synthetic evaluation, including a 24-question
+> demo review with seven planted traps, not a customer deployment. I frame them as
+> demonstrated behavior.
 
 ## Business problem
 
@@ -85,9 +87,8 @@ The pipeline is a governed sequence of agents:
 
 On the synthetic golden set:
 
-- Roughly 6.2 hours average turnaround, down from about 3 days by hand.
 - About 75 percent of questions auto-drafted with supporting evidence.
-- 47 unsupported commitments caught across a 150-question review.
+- 7 of 7 planted traps caught in the 24-question demo review.
 - 0 confidently wrong answers, and a retrieval Hit@1 of 1.00 with MRR of 1.00 on the
   evaluation set.
 
