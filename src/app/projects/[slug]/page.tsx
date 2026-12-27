@@ -125,10 +125,15 @@ export default async function ProjectDetailPage({
             // analytics; the poster is the product's landing-page screenshot
             // (its `coverImage`), so the thumbnail matches the one in the home
             // "SEE THEM LIVE" showcase, with the film's brand frame as fallback.
+            // `detailPoster` overrides it for a single project.
             <ProjectFilm
               slug={frontmatter.slug}
               src={frontmatter.video}
-              poster={frontmatter.coverImage ?? frontmatter.videoPoster}
+              poster={
+                frontmatter.detailPoster ??
+                frontmatter.coverImage ??
+                frontmatter.videoPoster
+              }
               captions={frontmatter.videoCaptions}
             />
           ) : frontmatter.coverImage ? (

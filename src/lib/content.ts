@@ -31,6 +31,8 @@ export type ProjectFrontmatter = {
   // fall back to `coverImage`, so the surfaces degrade cleanly.
   video?: string;
   videoPoster?: string;
+  // Shown before the film plays on the project page. Defaults to coverImage.
+  detailPoster?: string;
   videoCaptions?: string;
   accent?: string;
 };
